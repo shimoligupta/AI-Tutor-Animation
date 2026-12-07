@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Remotion
+out/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+my-video-git-backup/

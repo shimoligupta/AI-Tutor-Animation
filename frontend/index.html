@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<button id="sidebar-toggle" class="sidebar-toggle">☰</button>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                🎓 <span>AI Tutor</span>
+            </div>
+
+            <div class="tagline">
+                Learn • Understand • Grow
+            </div>
+        </header>
+
+
+        <!-- Main Chat Area -->
+
+        <aside class="sidebar">
+    <h2>AI Tutor</h2>
+
+    <button id="new-chat-btn" class="new-chat-btn">
+        ＋ New Chat
+    </button>
+
+    <div class="history">
+        <h3>History</h3>
+
+        <div id="chat-list"></div>
+    </div>
+</aside>
+
+        <main class="chat-container">
+
+            <div class="welcome">
+                <h1>👋 Hello!</h1>
+                <p>
+                    I'm your AI Tutor. Ask me anything related to your studies.
+                </p>
+            </div>
+
+
+            <!-- Example Subjects -->
+            <div class="subjects">
+
+                <button>💻 Programming</button>
+                <button>📐 Mathematics</button>
+                <button>🔬 Science</button>
+                <button>📚 Computer Science</button>
+
+            </div>
+
+
+            <!-- Answer Area -->
+            <div id="chat-box" class="chat-box">
+                <!-- AI answers will appear here -->
+            </div>
+            <iframe
+    id="remotion-player-frame"
+    src="http://localhost:5173/"
+    title="AI Tutor Animation Player"
+    style="width:100%; height:450px; border:0; display:none;"
+></iframe>
+
+        </main>
+
+
+        <!-- Input Area -->
+        <div class="input-area">
+
+            <button id="mic-btn" class="icon-btn">
+                🎤
+            </button>
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask your study question..."
+            >
+
+            <button id="send-btn" class="send-btn">
+                ➤
+            </button>
+
+        </div>
+
+
+        <footer>
+            AI Tutor • Your Personal Learning Assistant
+        </footer>
+
+    </div>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
